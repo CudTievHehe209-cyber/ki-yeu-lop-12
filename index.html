@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kỉ yếu học sinh lớp 12</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f1f3f6;
+            color: #1c3c60;
+            margin: 0;
+            padding: 25px 15px;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 14px;
+            box-shadow: 0 5px 20px #00000015;
+        }
+
+        /* PHẦN TIÊU ĐỀ */
+        header {
+            text-align: center;
+            border-bottom: 2px solid #1c3c60;
+            padding-bottom: 25px;
+            margin-bottom: 25px;
+        }
+
+        header h1 {
+            color: #1c3c60;
+            font-size: 32px;
+            text-transform: uppercase;
+        }
+
+        header p {
+            font-style: italic;
+            color: #555;
+        }
+
+        /* PHẦN GIỚI THIỆU */
+        .gioi-thieu {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            margin: 25px 0;
+        }
+
+        .gioi-thieu .text {
+            flex: 1;
+        }
+
+        .gioi-thieu img {
+            width: 43%;
+            max-width: 410px;
+            border: 3px solid #d9a574;
+            border-radius: 8px;
+        }
+
+        /* TIÊU ĐỀ CÁC MỤC */
+        h2 {
+            color: #1c3c60;
+            font-size: 21px;
+            border-left: 5px solid #d9a574;
+            padding-left: 12px;
+            margin-top: 25px;
+        }
+
+        /* ÂM THANH */
+        audio {
+            width: 100%;
+            max-width: 440px;
+        }
+
+        /* LIÊN KẾT */
+        .social {
+            background-color: #edf1f4;
+            padding: 12px 15px;
+            margin: 8px 0;
+            border-radius: 7px;
+        }
+
+        .social a {
+            color: #c28b56;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .social a:hover {
+            color: #1c3c60;
+            text-decoration: underline;
+        }
+
+        /* FORM LƯU BÚT */
+        .form-box {
+            background-color: #f7f9fb;
+            border: 1px solid #cbd6e2;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        input[type="text"], select, textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #cbd6e2;
+            border-radius: 5px;
+            font-size: 14px;
+            margin-top: 5px;
+        }
+
+        textarea {
+            height: 100px;
+            resize: vertical;
+        }
+
+        input[type="radio"] {
+            margin-left: 5px;
+        }
+
+        button {
+            background-color: #1c3c60;
+            color: white;
+            padding: 10px 22px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background-color: #315d89;
+        }
+
+        .btn-xoa {
+            background-color: #d9a574;
+            margin-left: 10px;
+        }
+
+        .btn-xoa:hover {
+            background-color: #bd8958;
+        }
+
+        /* BẢNG MÔN THI */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 1px solid #cbd6e2;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #1c3c60;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f1f4f7;
+        }
+
+        /* LỜI CHÚC */
+        #loiChucDaGui {
+            margin-top: 20px;
+        }
+
+        .loi-chuc {
+            background: #edf1f4;
+            padding: 12px;
+            margin-top: 10px;
+            border-left: 4px solid #d9a574;
+            border-radius: 5px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 35px;
+            padding-top: 15px;
+            border-top: 1px solid #ddd;
+            color: #777;
+        }
+
+        /* GIAO DIỆN ĐIỆN THOẠI */
+        @media (max-width: 650px) {
+            .container {
+                padding: 18px;
+            }
+
+            header h1 {
+                font-size: 25px;
+            }
+
+            .gioi-thieu {
+                flex-direction: column;
+            }
+
+            .gioi-thieu img {
+                width: 100%;
+            }
+
+            table {
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- TIÊU ĐỀ -->
+    <header>
+        <h1>KỈ YẾU HỌC SINH LỚP 12</h1>
+        <p>
+            Chặng đường ba năm học Trung học phổ thông khép lại
+            với nhiều dấu ấn đáng trân trọng, tri ân thầy cô,
+            gia đình và bạn bè.
+        </p>
+    </header>
+
+    <!-- GIỚI THIỆU VÀ HÌNH ẢNH -->
+    <section class="gioi-thieu">
+
+        <div class="text">
+            <h2>Định hướng nghề nghiệp</h2>
+            <p>
+                Ở thời điểm chuẩn bị khép lại hành trình 
+				học tập dưới mái trường THPT, em bắt đầu 
+				suy nghĩ nghiêm túc hơn về con đường tương 
+				lai của mình. Em mong muốn tìm được một ngành
+				nghề phù hợp với sở thích, khả năng và đam mê
+				của bản thân. Em hiểu rằng thành công không
+				đến một cách dễ dàng mà cần có sự cố gắng, kiên
+				trì và tinh thần học hỏi không ngừng. Vì vậy, em 
+				sẽ tiếp tục nỗ lực học tập, tích lũy kiến thức 
+				và hoàn thiện bản thân, trước mắt là quyết tâm
+				đạt kết quả tốt trong kỳ thi tốt nghiệp THPT để
+				mở ra những cơ hội mới cho tương lai.
+            </p>
+            <h2>Âm thanh kỉ niệm</h2>
+            <audio controls>
+                <source src="./am-thanh.mp3" 
+			type="audio/mpeg">
+            </audio>
+        </div>
+        <img src="./anh-ca-nhan.jpg"
+             alt="Ảnh kỉ niệm học sinh lớp 12" width="250">
+
+    </section>
+
+    <!-- LIÊN KẾT MẠNG XÃ HỘI -->
+    <section>
+        <h2>Liên kết mạng xã hội</h2>
+
+        <div class="social">
+            Trang cá nhân học sinh:
+            <a href="https://www.facebook.com/profile.php?id=61588119217800"
+               target="_blank">Facebook cá nhân</a>
+        </div>
+
+        <div class="social">
+            Trang cá nhân giáo viên:
+            <a href="https://www.facebook.com/"
+               target="_blank">Facebook cô giáo chủ nhiệm</a>
+        </div>
+
+        <div class="social">
+            Trang cá nhân bạn cùng lớp:
+            <a href="https://www.facebook.com/"
+               target="_blank">Facebook bạn thân</a>
+        </div>
+    </section>
+
+    <!-- BIỂU MẪU LƯU BÚT -->
+    <section>
+        <h2>Biểu mẫu gửi lời chúc và lưu bút</h2>
+
+        <div class="form-box">
+
+            <form id="luuBut">
+
+                <label>Môn học để lại nhiều ấn tượng:</label>
+
+                <select id="monHoc">
+                    <option>Ngữ Văn</option>
+                    <option>Toán</option>
+                    <option>Tiếng Anh</option>
+                    <option>Vật Lí</option>
+                    <option>Hóa Học</option>
+                    <option>Sinh Học</option>
+                    <option>Lịch Sử</option>
+                    <option>Địa Lí</option>
+                </select>
+
+                <label>Họ và tên:</label>
+
+                <input type="text" id="hoTen"
+                       placeholder="Nhập họ tên của bạn..."
+                       required>
+
+                <label>Đối tượng gửi:</label>
+
+                <input type="radio" name="doiTuong"
+                       value="Giáo viên"> Giáo viên
+
+                <input type="radio" name="doiTuong"
+                       value="Học sinh" checked> Học sinh
+
+                <label>Nội dung lưu bút:</label>
+
+                <textarea id="noiDung"
+                    placeholder="Viết lời chúc của bạn tại đây..."
+                    required></textarea>
+
+                <button type="submit">Gửi thông tin</button>
+
+                <button type="reset" class="btn-xoa">
+                    Xóa nội dung
+                </button>
+
+            </form>
+        </div>
+
+        <div id="loiChucDaGui"></div>
+    </section>
+
+    <!-- DANH SÁCH MÔN THI -->
+    <section>
+        <h2>Danh sách 3 môn thi tự chọn</h2>
+
+        <table>
+            <tr>
+                <th>Môn thi</th>
+                <th>Lý do lựa chọn và định hướng</th>
+                <th>STT</th>
+            </tr>
+
+            <tr>
+                <td>Lịch Sử</td>
+                <td>
+                    Khám phá và biết thêm về lịch sử hình thành của đất nước và thế giới.
+                </td>
+                <td>1</td>
+            </tr>
+
+            <tr>
+                <td>Toán</td>
+                <td>
+                    Môn học nền tảng rèn luyện tư duy logic và
+                    đáp ứng yêu cầu xét tuyển của nhiều khối
+                    ngành đào tạo.
+                </td>
+                <td>2</td>
+            </tr>
+
+            <tr>
+                <td>Ngữ Văn</td>
+                <td>
+                    Môn học giúp rèn luyện khả năng diễn đạt,
+                    tư duy phân tích tác phẩm và đáp ứng yêu cầu
+                    xét tuyển của nhiều khối ngành.
+                </td>
+                <td>3</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- CHÂN TRANG -->
+    <footer>
+        <p>© 2026 - Kỉ yếu học sinh lớp 12</p>
+        <p>Lưu giữ thanh xuân - Trân trọng những kỉ niệm</p>
+    </footer>
+
+</div>
+
+<script>
+    // XỬ LÝ BIỂU MẪU GỬI LỜI CHÚC
+
+    document.getElementById("luuBut")
+    .addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        let hoTen = document.getElementById("hoTen").value;
+        let monHoc = document.getElementById("monHoc").value;
+        let noiDung = document.getElementById("noiDung").value;
+
+        let doiTuong = document.querySelector(
+            'input[name="doiTuong"]:checked'
+        ).value;
+
+        let loiChuc = document.createElement("div");
+        loiChuc.className = "loi-chuc";
+
+        let ten = document.createElement("strong");
+        ten.textContent = hoTen;
+
+        let thongTin = document.createElement("p");
+        thongTin.textContent =
+            "Đối tượng: " + doiTuong +
+            " | Môn học: " + monHoc;
+
+        let noiDungMoi = document.createElement("p");
+        noiDungMoi.textContent = noiDung;
+
+        loiChuc.appendChild(ten);
+        loiChuc.appendChild(thongTin);
+        loiChuc.appendChild(noiDungMoi);
+
+        document.getElementById("loiChucDaGui")
+        .appendChild(loiChuc);
+
+        alert("Gửi lời chúc thành công!");
+
+        document.getElementById("luuBut").reset();
+    });
+</script>
+
+</body>
+</html>
